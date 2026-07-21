@@ -1,0 +1,8 @@
+.env
+config.yaml
+__pycache__/
+*.pyc
+outputs/summaries/
+.venv/
+src/themes.py
+src/run_racism_inquiry.ps1

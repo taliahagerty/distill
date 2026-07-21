@@ -1,0 +1,3 @@
+data:
+  raw_submissions: "PATH/TO/your/submissions/folder"
+  output_dir: "PATH/TO/your/output/folder"
